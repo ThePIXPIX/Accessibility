@@ -1,0 +1,10 @@
+{
+  "name": "Accessibility",
+  "version_number": "0.1.25",
+  "website_url": "https://discord.gg/DvErue4TDM",
+  "description": "Visual Threat Radar using icons, shapes, color, contrast, and labeling, alongside additional Valheim-focused accessibility features.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ]
+}
+
